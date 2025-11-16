@@ -1,0 +1,53 @@
+﻿  main.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(424,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(468,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(507,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(546,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(583,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1272,117): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1291,113): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1309,115): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1328,111): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1457,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1465,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(1497,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\main.cpp(609,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  s7.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\S7\s7.cpp(93,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\S7\s7.cpp(105,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\S7\s7.cpp(106,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\S7\s7.cpp(494,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\S7\s7.cpp(520,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  snap7.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+D:\Magdy\TBSTAR\Childs\IPC_Child_S7_final\CompleteS7.h(627): warning C4715: 's7_client_init_operation': not all control paths return a value
+  All 3764 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  IPC_Child_S7_final.vcxproj -> D:\Magdy\TBSTAR\Childs\x64\Release\IPC_Child_S7_final.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

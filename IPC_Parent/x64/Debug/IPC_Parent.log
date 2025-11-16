@@ -1,0 +1,100 @@
+﻿  s7.cpp
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(92,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(104,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(105,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(493,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(519,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  main.cpp
+  Please define _WIN32_WINNT or _WIN32_WINDOWS appropriately. For example:
+  - add -D_WIN32_WINNT=0x0601 to the compiler command line; or
+  - add _WIN32_WINNT=0x0601 to your project's Preprocessor Definitions.
+  Assuming _WIN32_WINNT=0x0601 (i.e. Windows 7 target).
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(658,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(691,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1267,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1641,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1757,21): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1871,21): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3006,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3112,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3145,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4077,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4383,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4416,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5362,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5670,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5703,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5841,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(6660,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(6967,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(7000,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(1227,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(3372,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(6796,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\main.cpp(698,37): warning C4305: '=': truncation from 'double' to 'float'
+D:\Magdy\TBSTAR\Childs\IPC_Parent\main.cpp(699,37): warning C4305: '=': truncation from 'double' to 'float'
+D:\Magdy\TBSTAR\Childs\IPC_Parent\main.cpp(700,37): warning C4305: '=': truncation from 'double' to 'float'
+D:\Magdy\TBSTAR\Childs\IPC_Parent\main.cpp(701,37): warning C4305: '=': truncation from 'double' to 'float'
+D:\Magdy\TBSTAR\Childs\IPC_Parent\main.cpp(702,37): warning C4305: '=': truncation from 'double' to 'float'
+  Generating Code...
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(143,1): warning C4715: 'industrial_programming_function': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(378,1): warning C4715: 'abplc_init_sharedMemory_Events': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1657,1): warning C4715: 'abplc_write_to_tag': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(2388,1): warning C4715: 's7_init_sharedMemory_Events': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3022,1): warning C4715: 's7_write_to_tag': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3507,1): warning C4715: 'mbtcpc_init_sharedMemory_Events': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4093,1): warning C4715: 'mbtcpc_write_to_tag': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4748,1): warning C4715: 'opcua_init_sharedMemory_Events': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5378,1): warning C4715: 'opcua_write_to_tag': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(6107,1): warning C4715: 'tcpc_init_sharedMemory_Events': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(6675,1): warning C4715: 'tcpc_write_to_tag': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(1290,1): warning C4715: 'HANDLE_ABPLC_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(3433,1): warning C4715: 'HANDLE_S7_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(5052,1): warning C4715: 'HANDLE_MBTCPC_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(6873,1): warning C4715: 'HANDLE_OPCUA_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(8448,1): warning C4715: 'HANDLE_TCPC_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\main.cpp(1,1): error C1128: number of sections exceeded object file format limit: compile with /bigobj

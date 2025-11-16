@@ -1,0 +1,707 @@
+{
+    "industrial_communications": {
+        "ABPLC": {
+            "operations": {
+                "operation1": {
+                    "cyclic_time": 1000,
+                    "id": "operation1",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 0,
+                    "sync": 1,
+                    "tag_name": "tag1_1234",
+                    "timout_ms": 5000
+                },
+                "operation2": {
+                    "cyclic_time": 1000,
+                    "id": "operation2",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 0,
+                    "sync": 1,
+                    "tag_name": "tag2_1234",
+                    "timout_ms": 5000
+                },
+                "operation3": {
+                    "cyclic_time": 1000,
+                    "id": "operation3",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 0,
+                    "sync": 1,
+                    "tag_name": "tag3_1234",
+                    "timout_ms": 5000
+                },
+                "operation4": {
+                    "cyclic_time": 1000,
+                    "id": "operation4",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 1,
+                    "sync": 1,
+                    "tag_name": "tag4_1234",
+                    "timout_ms": 5000
+                },
+                "operation5": {
+                    "cyclic_time": 1000,
+                    "id": "operation5",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 1,
+                    "sync": 1,
+                    "tag_name": "tag5_1234",
+                    "timout_ms": 5000
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "ST0001"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "II0000"
+                },
+                "datamapping3": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping3",
+                    "index": 0,
+                    "operation_key": "operation3",
+                    "sync": 0,
+                    "tag_key": "II0001"
+                },
+                "datamapping4": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping4",
+                    "index": 0,
+                    "operation_key": "operation4",
+                    "sync": 0,
+                    "tag_key": "II0002"
+                },
+                "datamapping5": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping5",
+                    "index": 0,
+                    "operation_key": "operation5",
+                    "sync": 0,
+                    "tag_key": "II0003"
+                }
+            },
+            "servers": {
+                "PLC1": {
+                    "cpu_backplane": 1,
+                    "cpu_slot": 1,
+                    "cpu_type": "LGX",
+                    "ip": "192.168.1.20",
+                    "protocol": "ab_eip",
+                    "server_name": "PLC1",
+                    "sync": 1
+                }
+            },
+            "tags": {
+                "tag1_1234": {
+                    "creating_timout_ms": 5000,
+                    "mandatory": true,
+                    "auto_reconnect": false,
+                    "data_type": "STRING",
+                    "element_count": 1,
+                    "element_size": 114,
+                    "full_tag_name": "castID",
+                    "full_tag_name_enable": true,
+                    "id": "tag1_1234",
+                    "server_name": "PLC1",
+                    "sync": 1,
+                    "tag_array_index": 0,
+                    "tag_array_name": "Data",
+                    "tag_location": "Local",
+                    "tag_slot": 3,
+                    "tag_type": "O"
+                },
+                "tag2_1234": {
+                    "creating_timout_ms": 5000,
+                    "mandatory": false,
+                    "auto_reconnect": true,
+                    "data_type": "DINT",
+                    "element_count": 1,
+                    "element_size": 4,
+                    "full_tag_name": "SowNumber",
+                    "full_tag_name_enable": true,
+                    "id": "tag2_1234",
+                    "server_name": "PLC1",
+                    "sync": 1,
+                    "tag_array_index": 0,
+                    "tag_array_name": "Data",
+                    "tag_location": "Local",
+                    "tag_slot": 3,
+                    "tag_type": "O"
+                },
+                "tag3_1234": {
+                    "creating_timout_ms": 5000,
+                    "mandatory": true,
+                    "auto_reconnect": true,
+                    "data_type": "DINT",
+                    "element_count": 1,
+                    "element_size": 4,
+                    "full_tag_name": "SeqNumber",
+                    "full_tag_name_enable": true,
+                    "id": "tag3_1234",
+                    "server_name": "PLC1",
+                    "sync": 1,
+                    "tag_array_index": 0,
+                    "tag_array_name": "Data",
+                    "tag_location": "Local",
+                    "tag_slot": 3,
+                    "tag_type": "O"
+                },
+                "tag4_1234": {
+                    "creating_timout_ms": 5000,
+                    "mandatory": true,
+                    "auto_reconnect": true,
+                    "data_type": "DINT",
+                    "element_count": 1,
+                    "element_size": 4,
+                    "full_tag_name": "Seqnumber_Reply",
+                    "full_tag_name_enable": true,
+                    "id": "tag4_1234",
+                    "server_name": "PLC1",
+                    "sync": 1,
+                    "tag_array_index": 0,
+                    "tag_array_name": "Data",
+                    "tag_location": "Local",
+                    "tag_slot": 3,
+                    "tag_type": "O"
+                },
+                "tag5_1234": {
+                    "creating_timout_ms": 5000,
+                    "mandatory": true,
+                    "auto_reconnect": true,
+                    "data_type": "DINT",
+                    "element_count": 1,
+                    "element_size": 4,
+                    "full_tag_name": "Decision",
+                    "full_tag_name_enable": true,
+                    "id": "tag5_1234",
+                    "server_name": "PLC1",
+                    "sync": 1,
+                    "tag_array_index": 0,
+                    "tag_array_name": "Data",
+                    "tag_location": "Local",
+                    "tag_slot": 3,
+                    "tag_type": "O"
+                }
+            }
+        },
+        "MBTCPC": {
+            "operations": {
+                "operation1": {
+                    "cyclic_time": 1000,
+                    "data_type": 1,
+                    "id": "operation1",
+                    "no_of_addresses": 2,
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 0,
+                    "server_key": "server1",
+                    "start_address": 4,
+                    "sync": 1
+                },
+                "operation2": {
+                    "cyclic_time": 1000,
+                    "data_type": 1,
+                    "id": "operation2",
+                    "no_of_addresses": 2,
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": true,
+                    "operation_mode": 1,
+                    "operation_type": 1,
+                    "server_key": "server2",
+                    "start_address": 0,
+                    "sync": 1
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "WO0000"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 1,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "WO0001"
+                },
+                "datamapping3": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping3",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "WO0002"
+                },
+                "datamapping4": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping4",
+                    "index": 1,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "WO0003"
+                }
+            },
+            "servers": {
+                "server1": {
+                    "id": "server1",
+                    "ip": "127.0.0.1",
+                    "mandatory": true,
+                    "auto_reconnect": false,
+                    "port": 1501,
+                    "server_name": "PLC1",
+                    "sync": 1,
+                    "timeout_sec": 3,
+                    "timeout_usec": 0
+                },
+                "server2": {
+                    "id": "server2",
+                    "ip": "127.0.0.1",
+                    "mandatory": true,
+                    "auto_reconnect": true,
+                    "port": 1502,
+                    "server_name": "PLC1Simu",
+                    "sync": 1,
+                    "timeout_sec": 3,
+                    "timeout_usec": 0
+                }
+            }
+        },
+        "OPCUA": {
+            "operations": {
+                "operation1": {
+                    "cyclic_time": 1000,
+                    "data_type": 3,
+                    "id": "operation1",
+                    "max_no_of_trials": 1,
+                    "nameSpace_typeNum": 4,
+                    "nameSpace_typeString_enable": false,
+                    "nameSpace_typeString_value": "http://Server interface_1",
+                    "nodeId_noOfAddresses": 1,
+                    "nodeId_typeNum": 2,
+                    "nodeId_typeString_enable": false,
+                    "nodeId_typeString_value": "",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 1,
+                    "server_key": "server1",
+                    "sync": 1
+                },
+                "operation2": {
+                    "cyclic_time": 1000,
+                    "data_type": 3,
+                    "id": "operation2",
+                    "max_no_of_trials": 1,
+                    "nameSpace_typeNum": 4,
+                    "nameSpace_typeString_enable": false,
+                    "nameSpace_typeString_value": "http://Server interface_1",
+                    "nodeId_noOfAddresses": 1,
+                    "nodeId_typeNum": 3,
+                    "nodeId_typeString_enable": false,
+                    "nodeId_typeString_value": "",
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 0,
+                    "server_key": "server1",
+                    "sync": 1
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 1,
+                    "tag_key": "II0000"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 1,
+                    "tag_key": "II0001"
+                }
+            },
+            "servers": {
+                "server1": {
+                    "id": "server1",
+                    "ip": "192.168.1.55",
+                    "mandatory": true,
+                    "auto_reconnect": true,
+                    "port": 4840,
+                    "security_enable": false,
+                    "security_policy": "Basic256Sha256",
+                    "security_signWithEncryption": false,
+                    "server_name": "S7-PLC",
+                    "sync": 1,
+                    "transport_protocol": "opc.tcp"
+                }
+            }
+        },
+        "S7": {
+            "operations": {
+                "operation1": {
+                    "cyclic_time": 1000,
+                    "data_size": 3,
+                    "db_number": 1,
+                    "id": "operation1",
+                    "no_of_addresses": 1,
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 1,
+                    "operation_type": 0,
+                    "s7_server_area_type": 3,
+                    "server_key": "server1",
+                    "start_address": 0,
+                    "sync": 1
+                },
+                "operation2": {
+                    "cyclic_time": 0,
+                    "data_size": 1,
+                    "db_number": 0,
+                    "id": "operation2",
+                    "no_of_addresses": 2,
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": true,
+                    "operation_mode": 0,
+                    "operation_type": 1,
+                    "s7_server_area_type": 0,
+                    "server_key": "server1",
+                    "start_address": 0,
+                    "sync": 1
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "II0000"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "BY0000"
+                },
+                "datamapping3": {
+                    "bit_offset": 0,
+                    "byte_offset": 1,
+                    "id": "datamapping3",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "BY0001"
+                }
+            },
+            "servers": {
+                "server1": {
+                    "id": "server1",
+                    "ip": "192.168.1.55",
+                    "mandatory": true,
+                    "auto_reconnect": true,
+                    "rack": 0,
+                    "server_name": "PLC1",
+                    "slot": 1,
+                    "sync": 1
+                }
+            }
+        },
+        "TCPC": {
+            "operations": {
+                "operation1": {
+                    "cyclic_time": 0,
+                    "data_size": 100,
+                    "id": "operation1",
+                    "no_of_data": 1,
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": false,
+                    "operation_mode": 0,
+                    "operation_type": 0,
+                    "read_timeout_ms": 5000,
+                    "server_key": "server1",
+                    "sync": 1
+                },
+                "operation2": {
+                    "cyclic_time": 1000,
+                    "data_size": 100,
+                    "id": "operation2",
+                    "no_of_data": 1,
+                    "on_change_bool_index": 0,
+                    "on_write_new_value": true,
+                    "operation_mode": 1,
+                    "operation_type": 1,
+                    "read_timeout_ms": 0,
+                    "server_key": "server2",
+                    "sync": 1
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 1,
+                    "tag_key": "ST0000"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 1,
+                    "tag_key": "ST0001"
+                }
+            },
+            "servers": {
+                "server1": {
+                    "id": "server1",
+                    "ip": "127.0.0.1",
+                    "mandatory": true,
+                    "auto_reconnect": false,
+                    "port": 1501,
+                    "server_name": "PLC1",
+                    "sync": 1
+                },
+                "server2": {
+                    "id": "server2",
+                    "ip": "127.0.0.1",
+                    "mandatory": true,
+                    "auto_reconnect": false,
+                    "port": 1502,
+                    "server_name": "PLC1Simu",
+                    "sync": 1
+                }
+            }
+        },
+        "MBTCPS": {
+            "operations": {
+                "operation1": {
+                    "data_type": 1,
+                    "id": "operation1",
+                    "no_of_addresses": 2,
+                    "operation_type": 0,
+                    "server_key": "server1",
+                    "start_address": 4,
+                    "sync": 1
+                },
+                "operation2": {
+                    "data_type": 1,
+                    "id": "operation2",
+                    "no_of_addresses": 2,
+                    "operation_type": 1,
+                    "server_key": "server1",
+                    "start_address": 4,
+                    "sync": 1
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "WO0000"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 1,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "WO0001"
+                },
+                "datamapping3": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping3",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "WO0002"
+                },
+                "datamapping4": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping4",
+                    "index": 1,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "WO0003"
+                }
+            },
+            "servers": {
+                "server1": {
+                    "id":"server1",
+                    "server_name": "PLC1",
+                    "ip": "127.0.0.1",
+                    "port": 1501, 
+                    "indication_timeout_sec": 0,
+                    "indication_timeout_usec": 0,
+                    "no_of_connection": 2,
+                    "mandatory": false,
+                    "start_address_bits": 0,
+                    "start_address_input_bits": 0,
+                    "start_address_registers": 0,
+                    "start_address_input_registers": 0,
+                    "no_of_bits": 0,
+                    "no_of_input_bits": 0,
+                    "no_of_registers": 10,
+                    "no_of_input_registers": 0,
+                    "sync": 1    
+                }
+            }
+        },
+        "OPCUAS": {
+            "operations": {
+                "operation1": {
+                    "id": "operation1",
+                    "no_of_addresses": 1,
+                    "operation_type": 0,
+                    "node_key": "node1",
+                    "sync": 1
+                },
+                "operation2": {
+                    "id": "operation2",
+                    "no_of_addresses": 1,
+                    "operation_type": 1,
+                    "node_key": "node1",
+                    "sync": 1
+                },
+                "operation3": {
+                    "id": "operation3",
+                    "no_of_addresses": 1,
+                    "operation_type": 1,
+                    "node_key": "node2",
+                    "sync": 1
+                }
+            },
+            "operations_data_mapping": {
+                "datamapping1": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping1",
+                    "index": 0,
+                    "operation_key": "operation1",
+                    "sync": 0,
+                    "tag_key": "II0000"
+                },
+                "datamapping2": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping2",
+                    "index": 0,
+                    "operation_key": "operation2",
+                    "sync": 0,
+                    "tag_key": "II0001"
+                },
+                "datamapping3": {
+                    "bit_offset": 0,
+                    "byte_offset": 0,
+                    "id": "datamapping3",
+                    "index": 0,
+                    "operation_key": "operation3",
+                    "sync": 0,
+                    "tag_key": "II0002"
+                }
+            },
+            "servers": {
+                "server1": {
+                    "id":"server1",
+                    "server_name": "S7-PLC",
+                    "port": 1501,
+                    "custom_nameSpaces":[
+                        "urn:custom-namespace-2",
+                        "urn:custom-namespace-3",
+                        "http://Server interface_1"],
+                    "mandatory":true,
+                    "sync": 1    
+                }
+            },
+            "nodes": {
+                "node1": {
+                    "id":"node1",
+                    "server_key": "server1",
+                    "display_name": "myValue1",
+                    "nameSpace_typeNum": 4,
+                    "nameSpace_typeString_enable": false,
+                    "nameSpace_typeString_value": "http://Server interface_1",
+                    "nodeId_noOfAddresses": 1,
+                    "nodeId_typeNum": 2,
+                    "nodeId_typeString_enable": false,
+                    "nodeId_typeString_value": "",
+                    "data_type": 3,
+                    "access_level_mask": 2,
+                    "sync": 1    
+                },
+                "node2": {
+                    "id":"node2",
+                    "server_key": "server1",
+                    "display_name": "myValue2",
+                    "nameSpace_typeNum": 4,
+                    "nameSpace_typeString_enable": false,
+                    "nameSpace_typeString_value": "http://Server interface_1",
+                    "nodeId_noOfAddresses": 1,
+                    "nodeId_typeNum": 3,
+                    "nodeId_typeString_enable": false,
+                    "nodeId_typeString_value": "",
+                    "data_type": 3,
+                    "access_level_mask": 0,
+                    "sync": 1    
+                }
+            }
+        }
+    }
+}

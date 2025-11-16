@@ -1,0 +1,6 @@
+D:\Magdy\TBSTAR\MyModbus_v2v2\Dependencies\s7\s7.cpp;D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\x64\Debug\s7.obj
+D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\libmodbus\modbus-data.c;D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\x64\Debug\modbus-data.obj
+D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\libmodbus\modbus-rtu.c;D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\x64\Debug\modbus-rtu.obj
+D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\libmodbus\modbus-tcp.c;D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\x64\Debug\modbus-tcp.obj
+D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\libmodbus\modbus.c;D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\x64\Debug\modbus.obj
+D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\main.cpp;D:\Magdy\TBSTAR\MyModbus_v2v2\IPC_Child_Modbus_Server\x64\Debug\main.obj

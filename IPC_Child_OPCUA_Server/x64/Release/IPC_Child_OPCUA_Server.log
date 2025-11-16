@@ -1,0 +1,21 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: The intermediate directory (x64\Release\) contains files shared from another project (IPC_Child_OPCUA_Server.vcxproj, IPC_Child_OPCUA.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  main.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\CompleteOPCUAServer.h(914,37): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '../IPC_Child_OPCUA_Server/main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\main.cpp(190,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\main.cpp(241,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\main.cpp(280,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  s7.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\S7\s7.cpp(93,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\S7\s7.cpp(105,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\S7\s7.cpp(106,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\S7\s7.cpp(494,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA_Server\S7\s7.cpp(520,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 2953 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  IPC_Child_OPCUA_Server.vcxproj -> D:\Magdy\TBSTAR\Childs\x64\Release\IPC_Child_OPCUA_Server.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

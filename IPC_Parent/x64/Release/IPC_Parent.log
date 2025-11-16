@@ -1,0 +1,103 @@
+﻿  main.cpp
+  Please define _WIN32_WINNT or _WIN32_WINDOWS appropriately. For example:
+  - add -D_WIN32_WINNT=0x0601 to the compiler command line; or
+  - add _WIN32_WINNT=0x0601 to your project's Preprocessor Definitions.
+  Assuming _WIN32_WINNT=0x0601 (i.e. Windows 7 target).
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(741,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(778,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1396,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(1699,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(2937,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3053,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(3090,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4082,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4431,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(4468,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5475,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5824,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(5861,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(6002,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(6879,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(7227,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(7264,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(7521,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(8238,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(8738,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(9127,37): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(9550,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(10071,22): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(1227,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(3372,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(6797,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(11306,30): warning C4129: '.': unrecognized character escape sequence
+  (compiling source file 'main.cpp')
+  
+  Generating code
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(435): warning C4715: 'abplc_init_sharedMemory_Events': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\functions.h(152): warning C4715: 'industrial_programming_function': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(8449): warning C4715: 'HANDLE_TCPC_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(6874): warning C4715: 'HANDLE_OPCUA_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(5052): warning C4715: 'HANDLE_MBTCPC_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(3433): warning C4715: 'HANDLE_S7_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(1290): warning C4715: 'HANDLE_ABPLC_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(11383): warning C4715: 'HANDLE_OPCUAS_Process_Update': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Parent\handlers.h(10134): warning C4715: 'HANDLE_MBTCPS_Process_Update': not all control paths return a value
+  724 of 9511 functions ( 7.6%) were compiled, the rest were copied from previous compilation.
+    190 functions were new in current compilation
+    691 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  IPC_Parent.vcxproj -> D:\Magdy\TBSTAR\Childs\x64\Release\IPC_Parent.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

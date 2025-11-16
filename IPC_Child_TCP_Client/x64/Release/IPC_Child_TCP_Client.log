@@ -1,0 +1,61 @@
+﻿  s7.cpp
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(92,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(104,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(105,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(493,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(519,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  main.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(393,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(437,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(476,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(515,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(552,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(588,21): warning C4477: 'fprintf' : format string '%ls' requires an argument of type 'wchar_t *', but variadic argument 1 has type 'LPSTR'
+  (compiling source file 'main.cpp')
+      D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(588,21):
+      consider using '%hs' in the format string
+      D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(588,21):
+      consider using '%s' in the format string
+      D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(588,21):
+      consider using '%Ts' in the format string
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(952,114): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(971,110): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(990,112): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(1009,108): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(1183,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(1192,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(1224,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\main.cpp(497,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+D:\Magdy\TBSTAR\Childs\IPC_Child_TCP_Client\CompleteMyTCPClient.h(637): warning C4715: 'tcp_client_init_operation': not all control paths return a value
+  All 3827 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  IPC_Child_TCP_Client.vcxproj -> D:\Magdy\TBSTAR\Childs\x64\Release\IPC_Child_TCP_Client.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

@@ -1,0 +1,18 @@
+﻿  main.cpp
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(586,142): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(624,142): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(660,150): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(695,150): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(732,146): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1157,107): warning C4267: 'argument': conversion from 'size_t' to 'const int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1280,113): warning C4267: 'argument': conversion from 'size_t' to 'const int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1411,120): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1428,116): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1443,118): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1460,114): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1706,154): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1714,154): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(1744,159): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\main.cpp(701,137): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+E:\Magdy\TBSTAR\MyOPCUA\IPC_Child_OPCUA\CompleteOPCUAClient.h(828): warning C4715: 'opcua_client_init_operation': not all control paths return a value
+  IPC_Child_OPCUA.vcxproj -> E:\Magdy\TBSTAR\MyOPCUA\x64\Debug\IPC_Child_OPCUA.exe

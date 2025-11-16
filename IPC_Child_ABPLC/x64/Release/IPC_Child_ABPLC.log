@@ -1,0 +1,53 @@
+﻿  s7.cpp
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(92,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(104,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(105,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(493,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp(519,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  main.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(464,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(503,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(547,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(591,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(628,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1018,107): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1037,103): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1061,105): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1080,101): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1150,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1158,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(1189,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\main.cpp(693,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(988): warning C4715: 'abplc_init_tags_json': not all control paths return a value
+D:\Magdy\TBSTAR\Childs\IPC_Child_ABPLC\CompleteABPLC.h(999): warning C4715: 'abplc_client_init_operation': not all control paths return a value
+  All 2455 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  IPC_Child_ABPLC.vcxproj -> D:\Magdy\TBSTAR\Childs\x64\Release\IPC_Child_ABPLC.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

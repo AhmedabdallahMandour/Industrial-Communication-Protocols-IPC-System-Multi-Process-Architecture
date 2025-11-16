@@ -1,0 +1,58 @@
+﻿  main.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(516,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(560,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(599,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(638,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(675,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1130,105): warning C4267: 'argument': conversion from 'size_t' to 'const int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1253,111): warning C4267: 'argument': conversion from 'size_t' to 'const int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1393,120): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1410,116): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1429,118): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1446,114): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1562,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1570,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(1602,26): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\main.cpp(707,18): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  s7.cpp
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\S7\s7.cpp(93,19): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\S7\s7.cpp(105,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\S7\s7.cpp(106,23): warning C4244: 'initializing': conversion from 'long' to 'uint8_t', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\S7\s7.cpp(494,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\S7\s7.cpp(520,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+D:\Magdy\TBSTAR\Childs\IPC_Child_OPCUA\CompleteOPCUAClient.h(781): warning C4715: 'opcua_client_init_operation': not all control paths return a value
+  All 3818 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  IPC_Child_OPCUA.vcxproj -> D:\Magdy\TBSTAR\Childs\x64\Release\IPC_Child_OPCUA.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

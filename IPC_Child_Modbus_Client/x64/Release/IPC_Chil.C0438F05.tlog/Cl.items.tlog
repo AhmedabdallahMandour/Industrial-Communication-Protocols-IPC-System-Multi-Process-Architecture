@@ -1,0 +1,6 @@
+D:\Magdy\TBSTAR\Childs\Dependencies\s7\s7.cpp;D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\x64\Release\s7.obj
+D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\libmodbus\modbus-data.c;D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\x64\Release\modbus-data.obj
+D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\libmodbus\modbus-rtu.c;D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\x64\Release\modbus-rtu.obj
+D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\libmodbus\modbus-tcp.c;D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\x64\Release\modbus-tcp.obj
+D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\libmodbus\modbus.c;D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\x64\Release\modbus.obj
+D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\main.cpp;D:\Magdy\TBSTAR\Childs\IPC_Child_Modbus_Client\x64\Release\main.obj
